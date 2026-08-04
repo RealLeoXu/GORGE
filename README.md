@@ -6,20 +6,20 @@ Made by Leo Xu for Berklee EP-491.
 
 ## Download
 
-Grab the latest build from the [Releases](../../releases) page — `GORGEv1.1-mac.zip` contains both VST3 and Audio Unit versions (Universal: Apple Silicon + Intel), plus a few starter presets.
+Grab the latest build from the [Releases](../../releases) page — `GORGEv1.2-mac.zip` contains both VST3 and Audio Unit versions (Universal: Apple Silicon + Intel), plus a few starter presets.
 
 ## Install
 
 1. Unzip, then copy each plugin to the matching folder:
    ```
-   GORGEv1.1.vst3       ->  ~/Library/Audio/Plug-Ins/VST3/
-   GORGEv1.1.component  ->  ~/Library/Audio/Plug-Ins/Components/
+   GORGEv1.2.vst3       ->  ~/Library/Audio/Plug-Ins/VST3/
+   GORGEv1.2.component  ->  ~/Library/Audio/Plug-Ins/Components/
    ```
 2. Rescan plugins in your DAW (or restart it).
 3. **If macOS says the plugin is "damaged" or from an unidentified developer:** this build is signed ad-hoc, not notarized, so Gatekeeper quarantines it after download. Clear that with:
    ```
-   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/GORGEv1.1.vst3
-   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/GORGEv1.1.component
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/GORGEv1.2.vst3
+   xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/GORGEv1.2.component
    ```
 4. (Optional) Copy the included presets into `~/Library/GORGE/Presets/` to have them show up in GORGE's own preset selector.
 
