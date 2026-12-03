@@ -1,0 +1,3 @@
+[submodule "plugin/thirdparty/juce"]
+	path = plugin/thirdparty/juce
+	url = https://github.com/juce-framework/JUCE.git

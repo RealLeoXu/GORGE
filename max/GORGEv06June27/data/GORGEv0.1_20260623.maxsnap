@@ -1,0 +1,369 @@
+{
+	"filetype" : "C74Snapshot",
+	"version" : 2,
+	"minorversion" : 0,
+	"name" : "GORGEv0.1",
+	"origin" : "GORGEv05",
+	"type" : "rnbo",
+	"subtype" : "",
+	"embed" : 0,
+	"snapshot" : 	{
+		"__sps" : 		{
+			"phasedistortion" : 			{
+
+			}
+,
+			"LowAndHigh" : 			{
+
+			}
+,
+			"sub" : 			{
+
+			}
+,
+			"crispy" : 			{
+
+			}
+,
+			"vol.mapping" : 			{
+
+			}
+,
+			"filter.follower" : 			{
+
+			}
+,
+			"sync" : 			{
+
+			}
+,
+			"LowAndHigh[1]" : 			{
+
+			}
+,
+			"pwm" : 			{
+
+			}
+,
+			"input_analysis" : 			{
+
+			}
+,
+			"ringmod" : 			{
+
+			}
+,
+			"filter.follower[1]" : 			{
+
+			}
+,
+			"bend" : 			{
+
+			}
+,
+			"sub[1]" : 			{
+
+			}
+,
+			"crispy[1]" : 			{
+
+			}
+,
+			"vol.mapping[1]" : 			{
+
+			}
+,
+			"octavetopitch" : 			{
+
+			}
+
+		}
+,
+		"GAIN" : 		{
+			"value" : 0.0
+		}
+,
+		"MIX" : 		{
+			"value" : 1.0
+		}
+,
+		"FILTERFOLLOWMIX" : 		{
+			"value" : 0.0
+		}
+,
+		"NOTCH.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"VOL.MAP.INT" : 		{
+			"value" : 0.0
+		}
+,
+		"CRISPY.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"CRISPY.RANGE" : 		{
+			"value" : 0.0
+		}
+,
+		"PD.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"PD.DRIVE" : 		{
+			"value" : 0.0
+		}
+,
+		"RM.RATIO" : 		{
+			"value" : 0.5
+		}
+,
+		"BEND.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"BENDEPTH" : 		{
+			"value" : -0.99
+		}
+,
+		"SYNC.RATIO" : 		{
+			"value" : 1.0
+		}
+,
+		"RM.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"WT.POS" : 		{
+			"value" : 0.512
+		}
+,
+		"Wave" : 		{
+			"value" : 1.0
+		}
+,
+		"OCTAVE" : 		{
+			"value" : -1.0
+		}
+,
+		"IN.THRESHOLD" : 		{
+			"value" : -52.0
+		}
+,
+		"SLOT_DEST14" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST15" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC5" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEST9" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC16" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEST11" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC15" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEST10" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC4" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH9" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST8" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC8" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH12" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC9" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH13" : 		{
+			"value" : 0.0
+		}
+,
+		"SYNC.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST16" : 		{
+			"value" : 0.0
+		}
+,
+		"NOTCH.SPEED" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH14" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST12" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC6" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH10" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST13" : 		{
+			"value" : 0.0
+		}
+,
+		"SUB.VOL" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC7" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH11" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST5" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH6" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC1" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEST4" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH5" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH7" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST6" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC2" : 		{
+			"value" : 1.0
+		}
+,
+		"DUTY" : 		{
+			"value" : 0.01
+		}
+,
+		"SLOT_DEST2" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH3" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST3" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH4" : 		{
+			"value" : 0.0
+		}
+,
+		"PWM.MIX" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST1" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEPTH2" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC14" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH1" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_SRC12" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH15" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC10" : 		{
+			"value" : 1.0
+		}
+,
+		"__presetid" : "GORGEv05",
+		"SLOT_DEPTH16" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC11" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_DEPTH8" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_DEST7" : 		{
+			"value" : 0.0
+		}
+,
+		"SLOT_SRC3" : 		{
+			"value" : 1.0
+		}
+,
+		"SLOT_SRC13" : 		{
+			"value" : 1.0
+		}
+
+	}
+
+}

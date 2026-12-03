@@ -1,0 +1,6 @@
+.DS_Store
+._*
+build/
+.vscode/
+.cache/
+max/**/other/

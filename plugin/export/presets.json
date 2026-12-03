@@ -1,0 +1,242 @@
+[
+  {
+    "name": "GORGEv0.1",
+    "preset": {
+      "BEND.MIX": {
+        "value": 0.526
+      },
+      "BENDEPTH": {
+        "value": -0.25
+      },
+      "CRISPY.MIX": {
+        "value": 0
+      },
+      "CRISPY.RANGE": {
+        "value": 100
+      },
+      "DUTY": {
+        "value": 0.1
+      },
+      "FILTERFOLLOWMIX": {
+        "value": 0
+      },
+      "GAIN": {
+        "value": 0
+      },
+      "IN.THRESHOLD": {
+        "value": -69
+      },
+      "MIX": {
+        "value": 1
+      },
+      "NOTCH.MIX": {
+        "value": 0
+      },
+      "NOTCH.SPEED": {
+        "value": 1
+      },
+      "OCTAVE": {
+        "value": -2
+      },
+      "PD.DRIVE": {
+        "value": 5.9
+      },
+      "PD.MIX": {
+        "value": 0.902
+      },
+      "PWM.MIX": {
+        "value": 0
+      },
+      "RM.MIX": {
+        "value": 0
+      },
+      "RM.RATIO": {
+        "value": 2
+      },
+      "SLOT_DEPTH1": {
+        "value": 0
+      },
+      "SLOT_DEPTH10": {
+        "value": 0
+      },
+      "SLOT_DEPTH11": {
+        "value": 0
+      },
+      "SLOT_DEPTH12": {
+        "value": 0
+      },
+      "SLOT_DEPTH13": {
+        "value": 0
+      },
+      "SLOT_DEPTH14": {
+        "value": 0
+      },
+      "SLOT_DEPTH15": {
+        "value": 0
+      },
+      "SLOT_DEPTH16": {
+        "value": 0
+      },
+      "SLOT_DEPTH2": {
+        "value": 0
+      },
+      "SLOT_DEPTH3": {
+        "value": 0
+      },
+      "SLOT_DEPTH4": {
+        "value": 0
+      },
+      "SLOT_DEPTH5": {
+        "value": 0
+      },
+      "SLOT_DEPTH6": {
+        "value": 0
+      },
+      "SLOT_DEPTH7": {
+        "value": 0
+      },
+      "SLOT_DEPTH8": {
+        "value": 0
+      },
+      "SLOT_DEPTH9": {
+        "value": 0
+      },
+      "SLOT_DEST1": {
+        "value": 0
+      },
+      "SLOT_DEST10": {
+        "value": 0
+      },
+      "SLOT_DEST11": {
+        "value": 0
+      },
+      "SLOT_DEST12": {
+        "value": 0
+      },
+      "SLOT_DEST13": {
+        "value": 0
+      },
+      "SLOT_DEST14": {
+        "value": 0
+      },
+      "SLOT_DEST15": {
+        "value": 0
+      },
+      "SLOT_DEST16": {
+        "value": 0
+      },
+      "SLOT_DEST2": {
+        "value": 0
+      },
+      "SLOT_DEST3": {
+        "value": 0
+      },
+      "SLOT_DEST4": {
+        "value": 0
+      },
+      "SLOT_DEST5": {
+        "value": 0
+      },
+      "SLOT_DEST6": {
+        "value": 0
+      },
+      "SLOT_DEST7": {
+        "value": 0
+      },
+      "SLOT_DEST8": {
+        "value": 0
+      },
+      "SLOT_DEST9": {
+        "value": 0
+      },
+      "SLOT_SRC1": {
+        "value": 1
+      },
+      "SLOT_SRC10": {
+        "value": 1
+      },
+      "SLOT_SRC11": {
+        "value": 1
+      },
+      "SLOT_SRC12": {
+        "value": 1
+      },
+      "SLOT_SRC13": {
+        "value": 1
+      },
+      "SLOT_SRC14": {
+        "value": 1
+      },
+      "SLOT_SRC15": {
+        "value": 1
+      },
+      "SLOT_SRC16": {
+        "value": 1
+      },
+      "SLOT_SRC2": {
+        "value": 1
+      },
+      "SLOT_SRC3": {
+        "value": 1
+      },
+      "SLOT_SRC4": {
+        "value": 1
+      },
+      "SLOT_SRC5": {
+        "value": 1
+      },
+      "SLOT_SRC6": {
+        "value": 1
+      },
+      "SLOT_SRC7": {
+        "value": 1
+      },
+      "SLOT_SRC8": {
+        "value": 1
+      },
+      "SLOT_SRC9": {
+        "value": 1
+      },
+      "SUB.VOL": {
+        "value": 0
+      },
+      "SYNC.MIX": {
+        "value": 0.996
+      },
+      "SYNC.RATIO": {
+        "value": 5.906906906906907
+      },
+      "VOL.MAP.INT": {
+        "value": 1
+      },
+      "WT.POS": {
+        "value": 0.468
+      },
+      "Wave": {
+        "value": 1
+      },
+      "__sps": {
+        "LowAndHigh": {},
+        "LowAndHigh[1]": {},
+        "bend": {},
+        "crispy": {},
+        "crispy[1]": {},
+        "filter.follower": {},
+        "filter.follower[1]": {},
+        "input_analysis": {},
+        "octavetopitch": {},
+        "pwm": {},
+        "ringmod": {},
+        "sub": {},
+        "sub[1]": {},
+        "sync": {},
+        "vol.mapping": {},
+        "vol.mapping[1]": {}
+      }
+    }
+  },
+  {
+    "name": "GORGEv0.1",
+    "preset": {}
+  }
+]

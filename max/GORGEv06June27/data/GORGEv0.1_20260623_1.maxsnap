@@ -1,0 +1,14 @@
+{
+	"filetype" : "C74Snapshot",
+	"version" : 2,
+	"minorversion" : 0,
+	"name" : "GORGEv0.1",
+	"origin" : "GORGEv05",
+	"type" : "rnbo",
+	"subtype" : "",
+	"embed" : 0,
+	"snapshot" : 	{
+		"__presetid" : "52732d43-5488-11f1-ad43-bef48977bcc8"
+	}
+
+}
